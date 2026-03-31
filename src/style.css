@@ -1,0 +1,55 @@
+html, body {
+    margin: 0;
+    background-color: black;
+    user-select: none;
+    /* background: linear-gradient( to bottom, #a1cdff, #006aff); */
+}
+
+@font-face {
+    font-family: "smooth_comic";
+    src: url(../assets/comic.otf) format("opentype");
+}
+
+@keyframes shake {
+  0%   { transform: translate(-50%, 0) translateX(0); }
+  20%  { transform: translate(-50%, 0) translateX(-5px); }
+  40%  { transform: translate(-50%, 0) translateX(5px); }
+  60%  { transform: translate(-50%, 0) translateX(-5px); }
+  80%  { transform: translate(-50%, 0) translateX(5px); }
+  100% { transform: translate(-50%, 0) translateX(0); }
+}
+
+#renderer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#question {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    color: white;
+    font-family: "smooth_comic", sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+#input {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    font-family: "smooth_comic", sans-serif;
+    margin: 0;
+    text-align: center;
+    color: white;
+    background-color: transparent;
+    border: 0;
+    outline: 0;
+    caret-color: transparent;
+}
+
+#input::placeholder {
+    color: rgb(229, 229, 229);
+}
